@@ -11,9 +11,9 @@ const CONFIG = {
   // "adquira hoje esse curso e vai ganhar de bônus 50 sermões".
   unlockSeconds: 68,
 
-  // Link do checkout deste curso (PENDENTE). Os parâmetros da URL da página
+  // Link do checkout deste curso (Hotmart). Os parâmetros da URL da página
   // (utm_*, fbclid, src…) são repassados automaticamente para o checkout.
-  checkoutUrl: '#',
+  checkoutUrl: 'https://pay.hotmart.com/C92365245Y',
 
   // Usados nos eventos do Pixel (ViewContent / CliqueCheckout).
   // PREÇO PROVISÓRIO: confirmar o valor real e atualizar também no index.html.
